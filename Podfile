@@ -6,6 +6,6 @@ target 'Sample App Objective-C' do
   use_frameworks!
 
   # Pods for Sample App Objective-C
-  pod 'Didomi-XCFramework', '2.55.0'
+  pod 'Didomi-XCFramework', '2.55.1'
   pod 'Google-Mobile-Ads-SDK'
 end
