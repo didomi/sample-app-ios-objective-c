@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		44D491D97A92505DB02A6FFC /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = E6F079D61ADABF562FC4C5D7 /* GoogleMobileAds */; };
 		BE29642E2938A6BF00202D1D /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = BE29642D2938A6BF00202D1D /* AppDelegate.m */; };
 		BE2964312938A6BF00202D1D /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = BE2964302938A6BF00202D1D /* SceneDelegate.m */; };
 		BE2964342938A6BF00202D1D /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = BE2964332938A6BF00202D1D /* ViewController.m */; };
@@ -18,12 +19,10 @@
 		BE2964722938C29000202D1D /* WebViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = BE2964712938C29000202D1D /* WebViewController.m */; };
 		BE2964742938DAA300202D1D /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = BE2964732938DAA300202D1D /* README.md */; };
 		BEA468A02B206CBE00EDC8D0 /* Montserrat.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BEA4689F2B206CBE00EDC8D0 /* Montserrat.ttf */; };
-		E8430E3065D213AAF30E88C3 /* Pods_Sample_App_Objective_C.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 97C38BCA85234FE6269FC7ED /* Pods_Sample_App_Objective_C.framework */; };
+		CF8F65F2E128ABA269ECF260 /* Didomi in Frameworks */ = {isa = PBXBuildFile; productRef = 46CDA950B9BC233C8656F139 /* Didomi */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		770BB7D1D1172DCB90F87133 /* Pods-Sample App Objective-C.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Sample App Objective-C.release.xcconfig"; path = "Target Support Files/Pods-Sample App Objective-C/Pods-Sample App Objective-C.release.xcconfig"; sourceTree = "<group>"; };
-		97C38BCA85234FE6269FC7ED /* Pods_Sample_App_Objective_C.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Sample_App_Objective_C.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		BE2964292938A6BF00202D1D /* Sample App Objective-C.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Sample App Objective-C.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		BE29642C2938A6BF00202D1D /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		BE29642D2938A6BF00202D1D /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
@@ -43,7 +42,6 @@
 		BE2964732938DAA300202D1D /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		BEA4689F2B206CBE00EDC8D0 /* Montserrat.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Montserrat.ttf; sourceTree = "<group>"; };
 		BEA468A12B206D1800EDC8D0 /* Colors.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Colors.xcassets; sourceTree = "<group>"; };
-		D4793677D839AD2B1A1D55AF /* Pods-Sample App Objective-C.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Sample App Objective-C.debug.xcconfig"; path = "Target Support Files/Pods-Sample App Objective-C/Pods-Sample App Objective-C.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,38 +49,20 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E8430E3065D213AAF30E88C3 /* Pods_Sample_App_Objective_C.framework in Frameworks */,
+				CF8F65F2E128ABA269ECF260 /* Didomi in Frameworks */,
+				44D491D97A92505DB02A6FFC /* GoogleMobileAds in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		2530C7528CA45F54B3773665 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				97C38BCA85234FE6269FC7ED /* Pods_Sample_App_Objective_C.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		3A4BA2DBF33E32DD22DC70F1 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				D4793677D839AD2B1A1D55AF /* Pods-Sample App Objective-C.debug.xcconfig */,
-				770BB7D1D1172DCB90F87133 /* Pods-Sample App Objective-C.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 		BE2964202938A6BF00202D1D = {
 			isa = PBXGroup;
 			children = (
 				BE2964732938DAA300202D1D /* README.md */,
 				BE29642B2938A6BF00202D1D /* Sample App Objective-C */,
 				BE29642A2938A6BF00202D1D /* Products */,
-				3A4BA2DBF33E32DD22DC70F1 /* Pods */,
-				2530C7528CA45F54B3773665 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -133,18 +113,19 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = BE2964422938A6BF00202D1D /* Build configuration list for PBXNativeTarget "Sample App Objective-C" */;
 			buildPhases = (
-				7879E6F5A93F8F906B557D57 /* [CP] Check Pods Manifest.lock */,
 				BE2964252938A6BF00202D1D /* Sources */,
 				BE2964262938A6BF00202D1D /* Frameworks */,
 				BE2964272938A6BF00202D1D /* Resources */,
-				4F3326BC3A207A967FE5D0FF /* [CP] Embed Pods Frameworks */,
-				D51098A83736ACAE3F3D269E /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = "Sample App Objective-C";
+			packageProductDependencies = (
+				46CDA950B9BC233C8656F139 /* Didomi */,
+				E6F079D61ADABF562FC4C5D7 /* GoogleMobileAds */,
+			);
 			productName = "Sample App Objective-C";
 			productReference = BE2964292938A6BF00202D1D /* Sample App Objective-C.app */;
 			productType = "com.apple.product-type.application";
@@ -172,6 +153,10 @@
 				Base,
 			);
 			mainGroup = BE2964202938A6BF00202D1D;
+			packageReferences = (
+				402DECAAE9A0AAD69A631CB8 /* XCRemoteSwiftPackageReference "didomi-ios-sdk-spm" */,
+				434EEC79E60500F44D267C2F /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
 			productRefGroup = BE29642A2938A6BF00202D1D /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -195,65 +180,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-
-/* Begin PBXShellScriptBuildPhase section */
-		4F3326BC3A207A967FE5D0FF /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Sample App Objective-C/Pods-Sample App Objective-C-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Sample App Objective-C/Pods-Sample App Objective-C-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Sample App Objective-C/Pods-Sample App Objective-C-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		7879E6F5A93F8F906B557D57 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Sample App Objective-C-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		D51098A83736ACAE3F3D269E /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Sample App Objective-C/Pods-Sample App Objective-C-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Sample App Objective-C/Pods-Sample App Objective-C-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Sample App Objective-C/Pods-Sample App Objective-C-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		BE2964252938A6BF00202D1D /* Sources */ = {
@@ -407,7 +333,6 @@
 		};
 		BE2964432938A6BF00202D1D /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = D4793677D839AD2B1A1D55AF /* Pods-Sample App Objective-C.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -428,6 +353,10 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.didomi.Sample-App-Objective-C";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -437,7 +366,6 @@
 		};
 		BE2964442938A6BF00202D1D /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 770BB7D1D1172DCB90F87133 /* Pods-Sample App Objective-C.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -458,6 +386,10 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.didomi.Sample-App-Objective-C";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -487,6 +419,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		402DECAAE9A0AAD69A631CB8 /* XCRemoteSwiftPackageReference "didomi-ios-sdk-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/didomi/didomi-ios-sdk-spm";
+			requirement = {
+				kind = exactVersion;
+				version = 2.56.0;
+			};
+		};
+		434EEC79E60500F44D267C2F /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		46CDA950B9BC233C8656F139 /* Didomi */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 402DECAAE9A0AAD69A631CB8 /* XCRemoteSwiftPackageReference "didomi-ios-sdk-spm" */;
+			productName = Didomi;
+		};
+		E6F079D61ADABF562FC4C5D7 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 434EEC79E60500F44D267C2F /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = BE2964212938A6BF00202D1D /* Project object */;
 }

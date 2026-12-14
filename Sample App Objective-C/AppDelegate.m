@@ -21,7 +21,10 @@
                                                                                      providerID: nil
                                                                       disableDidomiRemoteConfig: NO
                                                                                    languageCode: nil
-                                                                                       noticeID: @"DVLP9Qtd"]; // Replace with your notice ID, or remove if using domain targeting
+                                                                                       noticeID: @"DVLP9Qtd" // Replace with your notice ID, or set to nil if using domain targeting
+                                                                                    countryCode: nil
+                                                                                     regionCode: nil
+                                                                                     isUnderage: NO];
     
     // Initialize the SDK
     [didomi initialize: parameters];
